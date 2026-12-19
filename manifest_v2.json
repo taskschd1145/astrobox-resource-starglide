@@ -18,7 +18,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "开源仓库",
+      "url": "https://github.com/taskschd1145/StarGlide",
+      "icon": "github-logo"
+    }
+  ],
   "downloads": {
     "xmb10p": {
       "version": "0.1.0",
