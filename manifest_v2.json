@@ -3,7 +3,7 @@
     "id": "starglide",
     "restype": "canopus",
     "name": "快应用动画补全",
-    "description": "快应用动画补全\n\n为小米手环的快应用补全类似原生应用的启动过渡动画，让快应用的打开过程更加自然、流畅，带来更统一的系统交互体验。\n\n基于 Canopus 实现，目前支持小米手环 10 Pro（3.101.043 固件）。",
+    "description": "快应用动画补全\n\n为小米手环的快应用补全类似原生应用的启动过渡动画，让快应用的打开过程更加自然、流畅，带来更统一的系统交互体验。\n\n基于 Canopus 实现，目前支持\n小米手环 10 Pro（3.101.043 固件）。\n小米手环 9 Pro （由社区提供支持，3.3.190固件）\n小米手环 10/NFC（实验性支持，可能不可用，3.1.33固件）\n小米手环 11/NFC（实验性支持，可能不可用，4.100.179固件，不适用于4.100.211）",
     "preview": [
       "media/1000108255.webp",
       "media/1000108256.webp",
@@ -27,13 +27,68 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.1.0",
-      "file_name": "downloads/starglide-0.1.0.canopus",
-      "versionCode": 1,
+      "version": "0.1.1",
+      "file_name": "downloads/starglide-0.1.1.canopus",
+      "versionCode": 2,
       "canopus": {
         "abi": 2,
         "targets": [
           "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    },
+    "xmb9p": {
+      "version": "0.1.1",
+      "file_name": "downloads/starglide-0.1.1-xmb9p.canopus",
+      "versionCode": 2,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    },
+    "xmb11": {
+      "version": "0.1.1",
+      "file_name": "downloads/starglide-0.1.1-xmb11.canopus",
+      "versionCode": 2,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.179"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/starglide-0.1.1-xmb11.canopus",
+      "versionCode": 2,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.179"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "0.1.1",
+      "file_name": "downloads/starglide-0.1.1-xmb10.canopus",
+      "versionCode": 2,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb10nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/starglide-0.1.1-xmb10.canopus",
+      "versionCode": 2,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.33"
         ]
       }
     }
