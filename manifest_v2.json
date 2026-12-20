@@ -39,9 +39,15 @@
       }
     },
     "xmb9p": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarGlide-0.1.1-band9pro-3.1.190.canopus",
-      "versionCode": 2,
+      "version": "0.1.2",
+      "file_name": "downloads/StarGlide-0.1.2-band9pro-3.1.190.canopus",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "-修正启用 StarGlide 后，应用列表可以打开 Canopus 管理器，表盘入口却可能显示“打开失败”（result=6 error=0）的问题。"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -94,5 +100,11 @@
       }
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "0.1.2",
+      "strategy": "prompt",
+      "reason": "修正9Pro启用 StarGlide 后，应用列表可以打开 Canopus 管理器，表盘入口却可能显示“打开失败”（result=6 error=0）的问题。"
+    }
+  }
 }
